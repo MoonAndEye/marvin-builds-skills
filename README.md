@@ -5,13 +5,14 @@ Agent skills from the [Marvin Builds](https://www.youtube.com/@MarvinBuildsAI) c
 | Skill | What it does |
 |---|---|
 | [render-flicker-check](skills/render-flicker-check/SKILL.md) | Measures, locates and shows flicker in rendered video from a game engine or renderer: blinking pixels per frame, the worst window, and a magnified before/after clip. |
+| [godot-flicker-fix](skills/godot-flicker-fix/SKILL.md) | Finds and fixes flicker in Godot Movie Maker renders: a scene scanner, the settings to change, recording with frame blending, and a demo scene. Uses render-flicker-check to prove it. |
 
 ## Install
 
-Copy a skill's folder into your agent's skills folder, for example:
+Copy the skill folders you want into your agent's skills folder, for example:
 
 ```bash
-cp -R skills/render-flicker-check ~/.claude/skills/
+cp -R skills/render-flicker-check skills/godot-flicker-fix ~/.claude/skills/
 ```
 
 Each skill lists what it needs in its `SKILL.md`.

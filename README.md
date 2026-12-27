@@ -20,3 +20,5 @@ Each skill lists what it needs in its `SKILL.md`.
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
+
+Free to use, change and share. If these skills help you make something, a mention would be lovely: "Marvin Builds", a link to this repo, or just a word that you used it. It's a request, not a requirement.
